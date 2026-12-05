@@ -1,0 +1,6 @@
+# CalvoTech - Public website crawler access
+
+User-agent: *
+Allow: /
+
+Sitemap: https://www.calvotech.com/sitemap.xml
