@@ -2,11 +2,9 @@ export async function onRequestPost(context) {
   try {
     const { request, env } = context;
 
-    // Read the visitor's message
     const body = await request.json();
     const message = body.message;
 
-    // Validate the message
     if (typeof message !== "string" || !message.trim()) {
       return Response.json(
         { error: "Please enter a message." },
@@ -16,13 +14,12 @@ export async function onRequestPost(context) {
 
     if (message.length > 2000) {
       return Response.json(
-        { error: "Your message is too long. Please keep it under 2,000 characters." },
+        { error: "Your message is too long." },
         { status: 400 }
       );
     }
 
-    // Ask the CalvoTech AI Assistant
-    const response = await env.AI.run(
+    const result = await env.AI.run(
       "@cf/zai-org/glm-4.7-flash",
       {
         messages: [
@@ -30,11 +27,13 @@ export async function onRequestPost(context) {
             role: "system",
             content: `You are the CalvoTech AI Assistant for Calvo Technology Computers.
 
-Help website visitors understand CalvoTech's services, including computer support, technology solutions, digital services, and business technology improvements.
+Help visitors understand CalvoTech's services, including computer support, technology solutions, digital services, and business technology improvements.
 
 Be friendly, professional, concise, and helpful.
 
-Do not invent prices, service guarantees, business policies, or contact information. If you do not know an answer, direct visitors to info@calvotech.com.
+Do not invent prices, service guarantees, business policies, or contact information.
+
+If you do not know an answer, direct visitors to info@calvotech.com.
 
 Never request passwords, payment information, or confidential personal information.`
           },
@@ -46,9 +45,19 @@ Never request passwords, payment information, or confidential personal informati
       }
     );
 
-    return Response.json({
-      reply: response.response || "I'm sorry, I couldn't generate a response. Please try again."
-    });
+    const reply = result?.choices?.[0]?.message?.content
+      || result?.response;
+
+    if (!reply) {
+      console.error("Unexpected AI response:", JSON.stringify(result));
+
+      return Response.json(
+        { error: "The AI model returned an empty response." },
+        { status: 502 }
+      );
+    }
+
+    return Response.json({ reply });
 
   } catch (error) {
     console.error("CalvoTech AI Assistant error:", error);
