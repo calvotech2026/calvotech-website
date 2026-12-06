@@ -298,7 +298,129 @@
                 </div>
             </div>
         </div>
-    </section><section class="s_quotes_carousel_wrapper" data-vxml="001" data-vcss="002" data-snippet="s_quotes_carousel" data-name="Quotes">
+    </section><section id="calvotech-ai-assistant" class="pt64 pb64 o_colored_level">
+    <style>
+        #calvotech-ai-assistant .calvotech-ai-card {
+            border: 0;
+            border-radius: 14px;
+            box-shadow: 0 8px 28px rgba(0, 0, 0, 0.09);
+        }
+        #calvotech-ai-assistant .calvotech-ai-messages {
+            min-height: 180px;
+            max-height: 360px;
+            overflow-y: auto;
+            padding: 1.25rem;
+            background: #f7f8fa;
+            border-radius: 10px;
+        }
+        #calvotech-ai-assistant .calvotech-ai-message + .calvotech-ai-message {
+            margin-top: 1rem;
+        }
+        #calvotech-ai-assistant .calvotech-ai-message p {
+            margin-bottom: 0;
+            white-space: pre-wrap;
+        }
+        #calvotech-ai-assistant .calvotech-ai-status {
+            min-height: 1.5rem;
+        }
+    </style>
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-lg-9">
+                <div class="card calvotech-ai-card">
+                    <div class="card-body p-4 p-lg-5">
+                        <div class="text-center mb-4">
+                            <h2>CalvoTech AI Assistant</h2>
+                            <p class="lead mb-0">Have a technology or business question? Let's explore how CalvoTech can help.</p>
+                        </div>
+                        <div id="calvotech-ai-messages" class="calvotech-ai-messages mb-3" aria-live="polite" aria-relevant="additions">
+                            <div class="calvotech-ai-message">
+                                <strong>CalvoTech Assistant</strong>
+                                <p>Hello! I'm the CalvoTech AI Assistant. Ask me about our digital services, IT solutions, or how we can help your business.</p>
+                            </div>
+                        </div>
+                        <form id="calvotech-ai-form">
+                            <label class="visually-hidden" for="calvotech-ai-input">Your question</label>
+                            <div class="input-group">
+                                <input type="text" id="calvotech-ai-input" class="form-control" placeholder="Type your question here..." autocomplete="off" required>
+                                <button type="submit" id="calvotech-ai-send" class="btn btn-primary">Send</button>
+                            </div>
+                        </form>
+                        <p id="calvotech-ai-status" class="calvotech-ai-status text-muted small mt-2 mb-0" role="status"></p>
+                        <p class="text-muted small mt-2 mb-0 text-center">Please do not enter passwords, payment information, or confidential personal information.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script>
+    (function () {
+        const form = document.getElementById('calvotech-ai-form');
+        const input = document.getElementById('calvotech-ai-input');
+        const sendButton = document.getElementById('calvotech-ai-send');
+        const messages = document.getElementById('calvotech-ai-messages');
+        const status = document.getElementById('calvotech-ai-status');
+
+        if (!form || !input || !sendButton || !messages || !status) return;
+
+        function addMessage(label, message) {
+            const wrapper = document.createElement('div');
+            wrapper.className = 'calvotech-ai-message';
+            const heading = document.createElement('strong');
+            heading.textContent = label;
+            const paragraph = document.createElement('p');
+            paragraph.textContent = message;
+            wrapper.appendChild(heading);
+            wrapper.appendChild(paragraph);
+            messages.appendChild(wrapper);
+            messages.scrollTop = messages.scrollHeight;
+        }
+
+        form.addEventListener('submit', async function (event) {
+            event.preventDefault();
+            const message = input.value.trim();
+            if (!message || sendButton.disabled) return;
+
+            addMessage('You', message);
+            input.value = '';
+            sendButton.disabled = true;
+            input.disabled = true;
+            sendButton.textContent = 'Thinking...';
+            status.textContent = 'Please wait while the assistant prepares a response.';
+
+            try {
+                const response = await fetch('/api/chat', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ message: message })
+                });
+
+                if (!response.ok) {
+                    throw new Error('The assistant is temporarily unavailable.');
+                }
+
+                const data = await response.json();
+                if (!data || typeof data.reply !== 'string' || !data.reply.trim()) {
+                    throw new Error('No response was received.');
+                }
+
+                addMessage('CalvoTech Assistant', data.reply.trim());
+                status.textContent = '';
+            } catch (error) {
+                addMessage('CalvoTech Assistant', 'I’m sorry, but I couldn’t process your question right now. Please try again later or contact info@calvotech.com.');
+                status.textContent = 'Your message could not be processed.';
+            } finally {
+                sendButton.disabled = false;
+                input.disabled = false;
+                sendButton.textContent = 'Send';
+                input.focus();
+            }
+        });
+    })();
+    </script>
+</section>
+
+<section class="s_quotes_carousel_wrapper" data-vxml="001" data-vcss="002" data-snippet="s_quotes_carousel" data-name="Quotes">
         <div class="s_quotes_carousel carousel slide s_carousel_default oe_img_bg o_bg_img_center o_colored_level o_bg_img_origin_border_box" data-bs-ride="true" data-bs-interval="10000" style="background-image: url('assets/images/services-testimonial-background.jpg');" data-oe-shape-data="{'shape':'html_builder/Bold/16','colors':{'c5':'o-color-1'},'flip':['x'],'showOnMobile':false,'shapeAnimationSpeed':'0'}" id="myQuoteCarousel928706">
             <div class="carousel-inner">
                 
