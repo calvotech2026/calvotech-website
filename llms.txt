@@ -1,16 +1,37 @@
 # Calvo Technology Computers (CalvoTech)
 
-> Calvo Technology Computers (CalvoTech) provides technology services and business solutions, including AI and business optimization, IT project management, cloud solutions, web solutions, and CRM solutions.
+> Calvo Technology Computers (CalvoTech) provides professional IT consulting, technology support, and business solutions for individuals, home users, small and medium-sized businesses (SMBs), and growing organizations. CalvoTech works across Microsoft Windows, Apple, and Linux environments, including Dell, HP, Mac, Mac Pro, and iPad systems. Services include IT consulting, AI-driven digital transformation, business optimization, IT project management, cloud solutions, web development, and CRM integration.
 
 ## Business Overview
 
-CalvoTech helps businesses improve their technology operations, implement digital solutions, and optimize business processes.
+CalvoTech helps individuals and businesses make better use of technology, improve their IT operations, implement digital solutions, and optimize business processes.
 
-The company provides technology consulting, IT project management, digital transformation, and business technology solutions.
+The company provides technology consulting, computer and systems support, IT project management, digital transformation, and business technology solutions.
+
+CalvoTech supports a variety of technology platforms and manufacturers, helping customers select, configure, integrate, and manage technology to meet their needs.
+
+## Technology Platforms and Systems
+
+### Microsoft Windows
+Windows computers, business workstations, laptops, operating system support, configuration, and technology integration.
+
+### Apple
+Apple computers and devices, including Mac, Mac Pro, MacBook, and iPad systems. Apple technology integration, configuration, deployment, and Mobile Device Management (MDM).
+
+### Linux
+Linux-based computers, operating systems, and business technology environments.
+
+### Dell
+Dell desktop computers, laptops, workstations, and business systems.
+
+### HP
+HP desktop computers, laptops, workstations, and business systems.
+
+CalvoTech works with these platforms and systems to support individual users, home offices, and business technology environments.
 
 ## Service Areas
 
-CalvoTech is based in Orange County, California, and serves businesses and customers in:
+CalvoTech is based in Orange County, California, and serves individuals and businesses in:
 
 - Orange County, California
 - Los Angeles County, California
@@ -21,17 +42,21 @@ Remote services are available to customers who can be supported online.
 
 ## Services
 
+### IT Consulting and Technology Support
+
+Technology consulting, computer and systems support, troubleshooting, configuration, technology planning, and guidance for individuals and businesses.
+
 ### AI and Business Optimization
 
 Technology solutions designed to help businesses improve operations, streamline workflows, and explore practical artificial intelligence applications.
 
 ### IT Project Management and Transformation
 
-Technology planning, project coordination, IT implementation, and business technology improvement.
+Technology planning, project coordination, IT implementation, change management, and business technology improvement.
 
-### Cloud Solutions
+### Cloud Solutions and Endpoint Management
 
-Cloud-based technology solutions designed to support business operations, accessibility, and collaboration.
+Cloud-based technology solutions designed to support business operations, accessibility, and collaboration. Endpoint management and Mobile Device Management (MDM) solutions.
 
 ### Website and Web Solutions
 
@@ -39,7 +64,21 @@ Website development, web-based solutions, and digital services that support busi
 
 ### Customer Relationship Management (CRM) Solutions
 
-CRM solutions designed to help businesses organize customer information, improve relationship management, and streamline business processes.
+CRM solutions designed to help businesses organize customer information, improve customer relationships, and streamline business processes.
+
+### Intelligent Automation
+
+Technology-driven automation solutions designed to reduce repetitive tasks, improve workflows, and support business productivity.
+
+## Customers We Serve
+
+### Individuals and Home Users
+
+Technology support and guidance for personal computers, laptops, tablets, and everyday technology, including Windows, Apple, Linux, Dell, and HP systems.
+
+### Small and Medium-Sized Businesses
+
+IT consulting, technology planning, computer and systems support, cloud solutions, endpoint management, project management, AI integration, and business process optimization.
 
 ## Public Website Pages
 
@@ -59,7 +98,7 @@ CRM solutions designed to help businesses organize customer information, improve
 
 ## Website Information
 
-This website contains public business information and service descriptions.
+This website contains public business information, technology capabilities, and service descriptions.
 
 For current information about CalvoTech, consult the individual website pages listed above.
 
@@ -67,4 +106,4 @@ For current information about CalvoTech, consult the individual website pages li
 
 CalvoTech's website is the primary source for its published services, business information, and contact details.
 
-Service availability and project requirements may vary depending on customer needs.
+Technology platforms and manufacturers listed describe the environments and systems CalvoTech works with. Service availability and project requirements may vary depending on customer needs.
