@@ -26,40 +26,154 @@
         <script type="text/javascript" defer="defer" src="Services%20_%20My%20Website_files/web.assets_frontend_minimal.min_Wh4n.js"></script>
         <script type="text/javascript" defer="defer" src="Services%20_%20My%20Website_files/web.assets_frontend_lazy.min_Wh4n.js"></script>
         
-    <style id="conditional_visibility"></style>
+    <style id="conditional_visibility">
+        .ctc-faq-section {
+            background-color: #f8f9fa;
+        }
+        .ctc-faq-item {
+            border-bottom: 1px solid #dee2e6;
+            padding: 18px 4px;
+        }
+        .ctc-faq-item:first-of-type {
+            border-top: 1px solid #dee2e6;
+        }
+        .ctc-faq-item summary {
+            cursor: pointer;
+            font-size: 1.08rem;
+            font-weight: 600;
+            line-height: 1.5;
+            list-style: none;
+            position: relative;
+            padding-right: 30px;
+        }
+        .ctc-faq-item summary::-webkit-details-marker {
+            display: none;
+        }
+        .ctc-faq-item summary::after {
+            content: "+";
+            position: absolute;
+            right: 4px;
+            top: 0;
+            font-size: 1.35rem;
+            font-weight: 400;
+        }
+        .ctc-faq-item[open] summary::after {
+            content: "−";
+        }
+        .ctc-faq-answer {
+            padding: 14px 24px 0 0;
+            line-height: 1.7;
+        }
+        .ctc-faq-answer p {
+            margin-bottom: 0;
+        }
+    </style>
     <script type="application/ld+json">
+
+{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-      "@context": "https://schema.org",
-      "@graph": [
+      "@type": "Service",
+      "@id": "https://www.calvotech.com/services.html#ai-business-optimization",
+      "name": "AI & Business Optimization",
+      "provider": {
+        "@id": "https://www.calvotech.com/#organization"
+      },
+      "url": "https://www.calvotech.com/services.html"
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.calvotech.com/services.html#it-project-management",
+      "name": "IT Project Management & Transformation",
+      "provider": {
+        "@id": "https://www.calvotech.com/#organization"
+      },
+      "url": "https://www.calvotech.com/services.html"
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.calvotech.com/services.html#cloud-web-crm",
+      "name": "Cloud, Web & CRM Solutions",
+      "provider": {
+        "@id": "https://www.calvotech.com/#organization"
+      },
+      "url": "https://www.calvotech.com/services.html"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.calvotech.com/services.html#faq",
+      "url": "https://www.calvotech.com/services.html#faq",
+      "mainEntity": [
         {
-          "@type": "Service",
-          "@id": "https://www.calvotech.com/services.html#ai-business-optimization",
-          "name": "AI & Business Optimization",
-          "provider": {
-            "@id": "https://www.calvotech.com/#organization"
-          },
-          "url": "https://www.calvotech.com/services.html"
+          "@type": "Question",
+          "name": "What services does Calvo Technology Computers provide?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Calvo Technology Computers provides professional IT consulting, technology support, and business technology solutions for individuals, home users, small and medium-sized businesses, and growing organizations. Services include IT project management, cloud solutions, web development, CRM integration, AI-driven business optimization, and support for Windows, Apple, and Linux environments."
+          }
         },
         {
-          "@type": "Service",
-          "@id": "https://www.calvotech.com/services.html#it-project-management",
-          "name": "IT Project Management & Transformation",
-          "provider": {
-            "@id": "https://www.calvotech.com/#organization"
-          },
-          "url": "https://www.calvotech.com/services.html"
+          "@type": "Question",
+          "name": "Can I receive traditional IT consulting without adopting AI?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Absolutely. AI adoption is not a requirement. Calvo Technology Computers offers traditional IT consulting and technology solutions, including technology support, project management, cloud services, web development, and CRM integration. Recommendations are based on your needs and business objectives."
+          }
         },
         {
-          "@type": "Service",
-          "@id": "https://www.calvotech.com/services.html#cloud-web-crm",
-          "name": "Cloud, Web & CRM Solutions",
-          "provider": {
-            "@id": "https://www.calvotech.com/#organization"
-          },
-          "url": "https://www.calvotech.com/services.html"
+          "@type": "Question",
+          "name": "What is AI Visibility, and how can it help my business?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "AI Visibility focuses on helping businesses make their company information, services, and contact details easier for AI-powered answer platforms to understand and discover. This work can include Answer Engine Optimization (AEO) and Generative Engine Optimization (GEO)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can Calvo Technology Computers help businesses improve visibility in ChatGPT and Gemini?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Calvo Technology Computers can help businesses improve the clarity, consistency, and technical accessibility of their online information so AI platforms such as ChatGPT, Gemini, and other answer engines can better understand their services. Increased visibility or placement cannot be guaranteed."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What geographic areas does Calvo Technology Computers serve?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Calvo Technology Computers serves individuals and businesses throughout Orange County, Los Angeles County, and Riverside County, California. Remote technology services are also available."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does Calvo Technology Computers support Windows, Apple, and Linux?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Technology support and consulting are available across Windows, Apple, and Linux environments, including systems and equipment from manufacturers such as Dell and HP."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you help with cloud solutions, CRM integration, and IT project management?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Calvo Technology Computers helps individuals and organizations evaluate and implement practical technology solutions, including cloud services, website development, CRM integration, IT project management, and business technology improvements."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How can I schedule a consultation?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "To discuss your technology needs or request a consultation, visit the Contact Us page on the Calvo Technology Computers website and submit an inquiry. You can also call the business using the contact number listed on the website."
+          }
         }
       ]
     }
+  ]
+}
+
     </script>
 </head>
     <body class="" is-ready="true">
@@ -273,6 +387,74 @@
             <p>CalvoTech also provides remote technology services, allowing customers to receive assistance and business technology solutions online without requiring an in-person visit.</p>
 
             <p>Whether you need computer support, assistance with Windows, Apple, Linux, Dell, or HP systems, or business solutions involving AI, IT project management, cloud services, website development, and CRM integration, CalvoTech can help identify practical technology solutions to meet your needs.</p>
+        </div>
+    </section>
+
+
+    <section id="faq" class="s_text_block pt48 pb48 o_colored_level ctc-faq-section" data-snippet="s_text_block" data-name="Frequently Asked Questions">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-10">
+                    <h2 class="text-center mb-3">Frequently Asked Questions</h2>
+                    <p class="text-center mb-4">Learn more about our IT consulting, technology support, and business technology solutions.</p>
+
+            <details class="ctc-faq-item">
+                <summary>What services does Calvo Technology Computers provide?</summary>
+                <div class="ctc-faq-answer">
+                    <p>Calvo Technology Computers provides professional IT consulting, technology support, and business technology solutions for individuals, home users, small and medium-sized businesses, and growing organizations. Services include IT project management, cloud solutions, web development, CRM integration, AI-driven business optimization, and support for Windows, Apple, and Linux environments.</p>
+                </div>
+            </details>
+
+            <details class="ctc-faq-item">
+                <summary>Can I receive traditional IT consulting without adopting AI?</summary>
+                <div class="ctc-faq-answer">
+                    <p>Absolutely. AI adoption is not a requirement. Calvo Technology Computers offers traditional IT consulting and technology solutions, including technology support, project management, cloud services, web development, and CRM integration. Recommendations are based on your needs and business objectives.</p>
+                </div>
+            </details>
+
+            <details class="ctc-faq-item">
+                <summary>What is AI Visibility, and how can it help my business?</summary>
+                <div class="ctc-faq-answer">
+                    <p>AI Visibility focuses on helping businesses make their company information, services, and contact details easier for AI-powered answer platforms to understand and discover. This work can include Answer Engine Optimization (AEO) and Generative Engine Optimization (GEO).</p>
+                </div>
+            </details>
+
+            <details class="ctc-faq-item">
+                <summary>Can Calvo Technology Computers help businesses improve visibility in ChatGPT and Gemini?</summary>
+                <div class="ctc-faq-answer">
+                    <p>Calvo Technology Computers can help businesses improve the clarity, consistency, and technical accessibility of their online information so AI platforms such as ChatGPT, Gemini, and other answer engines can better understand their services. Increased visibility or placement cannot be guaranteed.</p>
+                </div>
+            </details>
+
+            <details class="ctc-faq-item">
+                <summary>What geographic areas does Calvo Technology Computers serve?</summary>
+                <div class="ctc-faq-answer">
+                    <p>Calvo Technology Computers serves individuals and businesses throughout Orange County, Los Angeles County, and Riverside County, California. Remote technology services are also available.</p>
+                </div>
+            </details>
+
+            <details class="ctc-faq-item">
+                <summary>Does Calvo Technology Computers support Windows, Apple, and Linux?</summary>
+                <div class="ctc-faq-answer">
+                    <p>Yes. Technology support and consulting are available across Windows, Apple, and Linux environments, including systems and equipment from manufacturers such as Dell and HP.</p>
+                </div>
+            </details>
+
+            <details class="ctc-faq-item">
+                <summary>Can you help with cloud solutions, CRM integration, and IT project management?</summary>
+                <div class="ctc-faq-answer">
+                    <p>Yes. Calvo Technology Computers helps individuals and organizations evaluate and implement practical technology solutions, including cloud services, website development, CRM integration, IT project management, and business technology improvements.</p>
+                </div>
+            </details>
+
+            <details class="ctc-faq-item">
+                <summary>How can I schedule a consultation?</summary>
+                <div class="ctc-faq-answer">
+                    <p>To discuss your technology needs or request a consultation, visit the Contact Us page on the Calvo Technology Computers website and submit an inquiry. You can also call the business using the contact number listed on the website.</p>
+                </div>
+            </details>
+                </div>
+            </div>
         </div>
     </section>
 
